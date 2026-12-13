@@ -35,7 +35,7 @@ clean: ## Clean the environment
 	@bundle install
 
 .test:
-	@bundle exec jekyll serve
+	@bundle exec jekyll serve --host 0.0.0.0
 
 .all_posts:
 	@bundle exec jekyll serve --future --drafts
