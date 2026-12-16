@@ -7,16 +7,8 @@
 name: Deploy the Future Posts
 
 on:
-  # Runs on every push to the default branch
-  push:
-    branches: ["main"]
-
-  # Also runs when a pull request targeting main is closed
-  pull_request:
-    types: [closed] 
-    branches: ["main"]
-
-  # Allows you to run this workflow manually from the Actions tab
+  # This workflow runs ONLY manually from the Actions tab (workflow_dispatch):
+  # publishes posts dated in the future (--future in the build step).
   workflow_dispatch:
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
