@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Nueva base: Kusatsu Onsen"
 excerpt: "Trayecto en shinkansen y autobús desde Nagoya hasta el pueblo termal de Kusatsu en las montañas de Gunma."
@@ -92,6 +93,7 @@ faqs:
   - question: "¿Necesito reservar el autobús a Kusatsu con antelación?"
     answer: "No es obligatorio, pero en temporada alta (invierno y fines de semana) es recomendable reservar para asegurar plaza, especialmente en las rutas desde Karuizawa."
 ---
+published: false
 
 # De Nagoya a las Termas de Kusatsu
 

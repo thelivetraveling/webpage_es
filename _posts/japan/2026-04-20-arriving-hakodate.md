@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Ciudad Base: Hakodate"
 excerpt: "Un viaje en Shinkansen desde Morioka a Hakodate para descubrir su famoso mercado matutino, las históricas colinas de Motomachi y la impresionante vista nocturna desde el monte Hakodate."
@@ -117,6 +118,7 @@ faqs:
   - question: "¿Es imprescindible ver la vista nocturna desde el monte Hakodate?"
     answer: "Sí, está considerada una de las tres vistas nocturnas más bellas de Japón, junto con las de Kobe y Nagasaki. La panorámica de la ciudad en forma de pescado (tobi-uo) sobre dos bahías es única. La mejor hora es justo después del atardecer, cuando se encienden las luces de la ciudad. Se puede subir en autobús, coche o teleférico."
 ---
+published: false
 
 # Hakodate: Puerta de Entrada a Hokkaido
 

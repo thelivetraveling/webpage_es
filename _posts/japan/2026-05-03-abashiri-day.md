@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Tren costero: de Shari a Abashiri por la orilla"
 excerpt: "Recorrido en tren por la costa este de Hokkaido desde Shari hasta Abashiri, visitando estaciones rurales y miradores sobre el Mar de Okhotsk."
@@ -144,6 +145,7 @@ faqs:
   - question: "¿Con qué frecuencia pasa el tren entre Shari y Abashiri?"
     answer: "La frecuencia es limitada, típicamente 4-6 trenes al día en cada dirección, por lo que es esencial planificar con el horario en mano. Algunos tramos tienen aún menos servicios. Se recomienda consultar los horarios actualizados en la estación de Shiretokoshari y planificar las paradas en consecuencia, ya que podrías tener que esperar varias horas para el siguiente tren."
 ---
+published: false
 
 # Tren costero: de Shari a Abashiri por la orilla
 

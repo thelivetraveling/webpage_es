@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Regreso a Sapporo: fin del recorrido por Hokkaido"
 excerpt: "Último viaje en tren desde Kushiro de regreso a Sapporo, finalizando el extenso recorrido por las regiones de Hokkaido."
@@ -71,6 +72,7 @@ faqs:
   - question: "¿Qué opciones de alojamiento hay cerca de la estación de Sapporo?"
     answer: "La zona alrededor de la estación de Sapporo (particularmente el lado norte) está repleta de opciones de alojamiento para todos los presupuestos, desde hoteles de negocios económicos como el Comfort Hotel hasta hoteles de mayor categoría como el Hotel Gracery Sapporo, JR Tower Hotel Nikko Sapporo y ANA Crowne Plaza. La ubicación es ideal para acceder al transporte y al centro de la ciudad."
 ---
+published: false
 
 # Regreso a Sapporo: fin del recorrido por Hokkaido
 

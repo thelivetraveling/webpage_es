@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "De Hakodate a Sapporo: primer contacto con Hokkaido"
 excerpt: "Viaje en Shinkansen desde Hakodate hasta Sapporo, explorando el Parque Odori y la Torre de TV en el primer acercamiento a la capital de Hokkaido."
@@ -102,6 +103,7 @@ faqs:
   - question: "¿Qué se puede ver en Sapporo en medio día de llegada?"
     answer: "El Parque Odori y la Torre de TV son perfectos para una primera toma de contacto. El parque, de 1.5 km de largo, divide el centro de la ciudad y ofrece vistas a edificios emblemáticos. Subir a la torre (90 metros) proporciona una panorámica excelente de la ciudad, especialmente al atardecer cuando se iluminan los edificios."
 ---
+published: false
 
 # Sapporo: Capital de Hokkaido
 

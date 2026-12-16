@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Recorrido por Morioka"
 excerpt: "Jornada explorando Morioka: ruinas del castillo, tiendas tradicionales, parques urbanos y museo arqueológico de la ciudad."
@@ -113,6 +114,7 @@ faqs:
   - question: "¿Se puede recorrer Morioka caminando en un día?"
     answer: "Sí, las principales atracciones están a distancia caminable. El recorrido completo desde el castillo hasta el museo arqueológico suma unos 8 kilómetros, factible en 4-6 horas con paradas."
 ---
+published: false
 
 # Explorando el Centro Histórico de Morioka
 

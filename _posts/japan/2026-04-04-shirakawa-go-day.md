@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "De Nagoya a Shirakawa-go"
 excerpt: "Un viaje en tren desde Nagoya hasta Takayama para explorar las históricas granjas con techo de paja de Shirakawa-go, culminando con una cena de ternera Hida."
@@ -80,6 +81,7 @@ faqs:
   - question: "¿Cómo llego desde Takayama a Shirakawa-go?"
     answer: "Desde la estación de Takayama, el acceso más directo es en autobús. El trayecto dura aproximadamente 50 minutos. Te recomiendo reservar tus billetes con antelación, especialmente durante la temporada alta de turismo."
 ---
+published: false
 
 # Un día viajando desde Nagoya a las granjas de Shirakawa-go
 

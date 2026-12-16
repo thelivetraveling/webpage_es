@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Hacia el este: camino a Shari y Shiretoko"
 excerpt: "Cambiamos de ciudad, pasando por Abashiri y llegar a Shari, puerta de entrada al salvaje Parque Nacional Shiretoko."
@@ -93,6 +94,7 @@ faqs:
   - question: "¿Es necesario alquilar un coche en Abashiri para visitar Shiretoko?"
     answer: "Sí, es muy recomendable. Aunque hay algunos autobuses que conectan Shari con puntos del Parque Nacional Shiretoko, su frecuencia es limitada, especialmente fuera de temporada alta. Tener coche propio ofrece mucha más flexibilidad para explorar la península de Shiretoko, incluyendo la catarata de Kamuiwakka y el cabo Shiretoko."
 ---
+published: false
 
 # Hacia el este: camino a Shari y Shiretoko
 

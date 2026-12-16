@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Al extremo este: cabo Nosappu en Nemuro"
 excerpt: "Viaje de un día desde Kushiro hasta Nemuro para visitar sus parques y el emblemático faro del cabo Nosappu, el punto más oriental de Japón."
@@ -106,6 +107,7 @@ faqs:
   - question: "¿Merece la pena el viaje hasta el cabo Nosappu solo por el faro?"
     answer: "Sí, especialmente si te interesa la geografía y los hitos simbólicos. El cabo Nosappu no solo es el punto más oriental de Japón, sino que desde el faro hay vistas espectaculares del océano Pacífico y, en días despejados, se pueden ver las islas Kuriles (actualmente bajo administración rusa). El lugar tiene un fuerte significado simbólico y una belleza natural agreste."
 ---
+published: false
 
 # Al extremo este: cabo Nosappu en Nemuro
 

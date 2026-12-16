@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Fortaleza y aguas termales: Hakodate al detalle"
 excerpt: "Segundo día en Hakodate explorando la histórica fortaleza Goryokaku, el santuario Yukura, el barrio de aguas termales de Yunokawa y la icónica vista del monte Hakodate."
@@ -104,6 +105,7 @@ faqs:
   - question: "¿Merece la pena subir a la torre de Goryokaku?"
     answer: "Definitivamente sí. La vista desde los 107 metros de altura es la única forma de apreciar completamente la forma de estrella única de la fortaleza, especialmente espectacular durante la temporada de cerezos en flor (finales de abril-mayo). La exposición del museo en el interior también ayuda a comprender su importancia histórica."
 ---
+published: false
 
 # Goryōkaku y Yunokawa: Historia y Aguas Termales
 

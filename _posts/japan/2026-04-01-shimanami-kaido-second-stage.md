@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Shimanami Kaido Día 2"
 excerpt: "Segunda etapa del Shimanami Kaido desde Omishima hasta Onomichi cruzando Ikuchijima e Innoshima con paradas en Setoda Sunset Beach, museo Hirayama Ikuo, Dolce gelato y miradores panorámicos."
@@ -130,6 +131,7 @@ faqs:
   - question: "¿Hay ferries desde las islas hasta Onomichi?"
     answer: "Sí, desde varios puntos de las islas hay ferries que acortan el trayecto hasta Onomichi. El ferry desde Setoda Port tarda aproximadamente cuarenta minutos y acepta bicicletas."
 ---
+published: false
 
 # Shimanami Kaido Día 2: De Omishima a Onomichi por la Isla del Limón
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Excursión a Ginzan Onsen"
 excerpt: "Viaje desde Sendai hasta Ginzan Onsen: pueblo termal histórico en las montañas de Yamagata con ryokans tradicionales junto al río."
@@ -116,6 +117,7 @@ faqs:
   - question: "¿Es necesario alojarse en Ginzan Onsen o se puede visitar en el día?"
     answer: "Se puede visitar en el día, pero alojarse permite disfrutar del pueblo iluminado por la noche, cuando los faroles de gas crean una atmósfera única sin turistas."
 ---
+published: false
 
 # De Sendai a Ginzan Onsen
 

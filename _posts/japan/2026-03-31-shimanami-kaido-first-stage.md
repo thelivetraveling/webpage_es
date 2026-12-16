@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Shimanami Kaido Día 1"
 excerpt: "Primera etapa del Shimanami Kaido desde Imabari, cruzando el puente Kurushima Kaikyo hasta Oshima con paradas en Sunrise Itoyama, Yoshiumi Iki-iki-kan, Dolphin Farm y Cyclist Sanctuary."
@@ -74,6 +75,7 @@ faqs:
   - question: "¿Dónde puedo alquilar bicicletas para el Shimanami Kaido?"
     answer: "Sunrise Itoyama ofrece alquiler de bicicletas desde las ocho de la mañana, incluyendo bicicletas eléctricas, de montaña y cross bikes. Se recomienda reservar con antelación durante temporada alta."
 ---
+published: false
 
 # Shimanami Kaido Día 1: El Primer Puente Triple Suspendido del Mundo
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Excursión a Yunokami Onsen"
 excerpt: "Viaje desde Sendai hasta Yunokami Onsen: estación termal histórica en la línea Aizu Railway con arquitectura tradicional de madera."
@@ -116,6 +117,7 @@ faqs:
   - question: "¿Qué hace especial a la estación de Yunokami Onsen?"
     answer: "Es una estación de madera con techo de paja construida en 1987 que recrea la arquitectura rural del periodo Edo. Tiene baños termales públicos dentro del edificio, únicos en Japón."
 ---
+published: false
 
 # De Sendai a la Estación Termal de Yunokami
 

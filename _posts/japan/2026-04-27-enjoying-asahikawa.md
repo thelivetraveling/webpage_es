@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Zoológico y ramen: día completo en Asahikawa"
 excerpt: "Segundo día en Asahikawa visitando el famoso zoológico Asahiyama y regresando a la Villa del Ramen para una segunda degustación, aprovechando la estancia local."
@@ -102,6 +103,7 @@ faqs:
   - question: "¿Es conveniente comprar la entrada al zoológico con antelación?"
     answer: "Sí, especialmente durante fines de semana, festivos y la temporada alta de verano. El Zoológico Asahiyama es muy popular y puede haber largas colas. Se pueden comprar entradas online en su sitio web oficial para ahorrar tiempo y asegurar el acceso."
 ---
+published: false
 
 # Zoológico Asahiyama y Segunda Visita a Villa del Ramen
 

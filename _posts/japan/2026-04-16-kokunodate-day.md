@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Excursión a Kakunodate"
 excerpt: "Viaje desde Morioka hasta Kakunodate: distrito samurái preservado con casas tradicionales, cerezos llorones y arquitectura del periodo Edo."
@@ -201,6 +202,7 @@ faqs:
   - question: "¿Cuánto cuestan las entradas a las casas samurái?"
     answer: "La entrada individual a cada casa cuesta entre 300 y 500 yenes. Existe un pase combinado por 1000 yenes que incluye acceso a las seis casas principales abiertas al público."
 ---
+published: false
 
 # El Distrito Samurái de Kakunodate
 

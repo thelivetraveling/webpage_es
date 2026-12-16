@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Día en Kusatsu Onsen"
 excerpt: "Recorrido por el pueblo termal de Kusatsu: Yubatake, baños públicos tradicionales y el rotenburo de Sainokawara."
@@ -101,6 +102,7 @@ faqs:
   - question: "¿Puedo visitar los baños públicos de Kusatsu sin alojamiento?"
     answer: "Sí, los baños públicos como Shirahata y Otaki no Yu están abiertos a visitantes externos. La entrada cuesta entre 200 y 600 yenes según el establecimiento."
 ---
+published: false
 
 # Explorando los Baños Termales de Kusatsu
 

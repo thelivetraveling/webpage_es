@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Un día en Hachinohe"
 excerpt: "Itinerario desde Morioka al mercado Hasshoku, las ruinas de los castillos Nejo y Hachinohe, y el sendero costero de Tanesashi."
@@ -138,6 +139,7 @@ faqs:
   - question: "¿Merece la pena el Hasshoku Center si no como marisco?"
     answer: "Totalmente. Además de pescado, tiene puestos de carne de la región, verduras, dulces locales y varios restaurantes donde probar especialidades como el senbei-jiru (sopa con galleta). Es una experiencia cultural."
 ---
+published: false
 
 # Hachinohe: del Mercado a la Costa del Pacífico
 

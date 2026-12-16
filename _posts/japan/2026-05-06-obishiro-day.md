@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Obihiro: jardines y santuario en el interior"
 excerpt: "Excursión desde Kushiro a Obihiro para explorar sus parques Midorigaoka y Manabe Garden, y visitar el santuario de Obihiro."
@@ -117,6 +118,7 @@ faqs:
   - question: "¿Qué es especial sobre los jardines de Obihiro?"
     answer: "Obihiro es conocida por sus espacios verdes. El Manabe Garden es un jardín paisajístico privado que se abrió al público, con cuidados diseños que cambian con las estaciones. El parque Midorigaoka es un amplio espacio público popular entre los locales para picnic y paseos. Ambos ofrecen un contraste tranquilo con el entorno urbano."
 ---
+published: false
 
 # Obihiro: jardines y santuario en el interior
 

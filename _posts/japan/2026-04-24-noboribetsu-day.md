@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "El infierno humeante de Noboribetsu"
 excerpt: "Excursión de un día desde Sapporo hasta los paisajes volcánicos de Noboribetsu, explorando el Valle del Infierno, el estanque Oyunuma y disfrutando de sus aguas termales naturales."
@@ -133,6 +134,7 @@ faqs:
   - question: "¿Es necesario reservar con antelación en los onsens de Noboribetsu?"
     answer: "Para los baños públicos diarios (como el de Yumoto Sagiriyu) no suele hacer falta reserva. Sin embargo, si quieres alojarte en un ryokan con aguas termales o acceder a baños privados, es muy recomendable reservar con semanas de antelación, especialmente en temporada alta (otoño) y fines de semana."
 ---
+published: false
 
 # Noboribetsu: Valle del Infierno Volcánico
 

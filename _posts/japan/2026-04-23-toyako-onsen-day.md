@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Volcanes y caldera: excursión al lago Toya"
 excerpt: "Excursión de un día desde Sapporo al lago Toya, visitando el parque de esculturas, el mirador del monte Usu y su observatorio volcánico en un paisaje espectacular."
@@ -110,6 +111,7 @@ faqs:
   - question: "¿Es seguro visitar el área volcánica del monte Usu?"
     answer: "Sí, las áreas turísticas están perfectamente monitorizadas y son seguras. El Observatorio Volcánico del Monte Usu proporciona información en tiempo real sobre la actividad sísmica. Los senderos y miradores están bien mantenidos y señalizados, permitiendo disfrutar de las vistas espectaculares de la caldera del lago Toya con total seguridad."
 ---
+published: false
 
 # Lago Toya: Caldera Volcánica de Hokkaido
 

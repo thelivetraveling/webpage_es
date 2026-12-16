@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Recorriendo Sapporo en metro y tren"
 excerpt: "Día explorando la extensa red de metro y trenes de Sapporo, visitando diferentes estaciones y distritos de la ciudad."
@@ -131,6 +132,7 @@ faqs:
   - question: "¿Vale la pena comprar un pase de transporte para un día en Sapporo?"
     answer: "Definitivamente, si planeas hacer varios viajes. El 'Sapporo Streetcar & Subway One-day Pass' (Dōnan Ya 1 Nichi Jōsha Ken) permite viajes ilimitados en metro, tranvía y autobuses urbanos por un día. También hay pases que incluyen trenes JR para áreas más amplias. Se pueden comprar en las máquinas expendedoras de las estaciones principales."
 ---
+published: false
 
 # Recorriendo Sapporo en metro y tren
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "El Cañón Geibikei y Hiraizumi"
 excerpt: "Un día desde Morioka navegando el desfiladero de Geibikei y explorando los templos Patrimonio Mundial de Hiraizumi."
@@ -113,6 +114,7 @@ faqs:
   - question: "¿Merece la pena Hiraizumi si ya he visitado Kioto o Nara?"
     answer: "Absolutamente. Hiraizumi representa el intento de crear una 'Tierra Pura Budista' en el lejano norte de Japón durante el siglo XII. Su escala es más íntima y su historia, vinculada al poderoso clan Fujiwara del Norte, es única. La combinación con el paisaje natural de Geibikei ofrece un contraste perfecto."
 ---
+published: false
 
 # Geibikei y Hiraizumi: Naturaleza e Historia del Norte
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Museo ferroviario de Omiya"
 excerpt: "Viaje desde Sendai hasta Ōmiya para visitar el Railway Museum: colección histórica de trenes japoneses y simuladores interactivos."
@@ -93,6 +94,7 @@ faqs:
   - question: "¿Cuánto tiempo se necesita para visitar el museo completo?"
     answer: "Se recomienda dedicar entre 3 y 4 horas para recorrer las exposiciones principales, probar los simuladores y ver las demostraciones de los trenes históricos en funcionamiento."
 ---
+published: false
 
 # Visita al Railway Museum de Ōmiya
 

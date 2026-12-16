@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Matane Nihon"
 excerpt: ""
@@ -89,3 +90,4 @@ faqs:
   - question: ""
     answer: ""
 ---
+published: false

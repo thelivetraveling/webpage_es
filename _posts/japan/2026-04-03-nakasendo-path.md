@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Ruta Nakasendō Clásica"
 excerpt: "Caminata histórica entre Nagiso y Magome: pueblos postales, cascadas y paso de montaña en Kiso."
@@ -100,6 +101,7 @@ faqs:
   - question: "¿Qué épocas del año son mejores para caminar el Nakasendō?"
     answer: "Primavera y otoño son óptimas por el clima y los colores del paisaje; verano es caluroso y el invierno puede ser frío y resbaladizo."
 ---
+published: false
 
 # Caminando la Historia: Nakasendō entre Nagiso y Magome
 

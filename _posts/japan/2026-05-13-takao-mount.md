@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Monte Takao: naturaleza cerca de Tokio"
 excerpt: "Excursión de un día desde Tokio al Monte Takao, tomando el tren desde Asakusabashi hasta Takaosanguchi y caminando por el sendero de la cascada Biwa."
@@ -114,3 +115,4 @@ faqs:
   - question: "¿Es difícil el sendero de la cascada Biwa (Trail 6) en el monte Takao?"
     answer: "El sendero 6 (Biwa Falls Course) es considerado el más desafiante de los principales senderos del monte Takao, pero sigue siendo manejable para la mayoría de las personas con una condición física básica. Incluye escaleras de piedra y algunos tramos empinados junto a la cascada. Es más húmedo y resbaladizo que otros senderos, por lo que se recomienda calzado adecuado. La recompensa son las vistas de la cascada Biwa y un ambiente más tranquilo."
 ---
+published: false

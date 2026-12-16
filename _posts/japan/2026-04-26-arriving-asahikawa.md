@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Asahikawa: del santuario a la villa del ramen"
 excerpt: "Viaje desde Sapporo a Asahikawa para explorar jardines, el santuario Kamikawa, y culminar en la famosa Villa del Ramen, regresando al mismo hotel."
@@ -156,6 +157,7 @@ faqs:
   - question: "¿Qué tiene de especial el ramen de Asahikawa?"
     answer: "El ramen de Asahikawa es famoso por su caldo shoyu (salsa de soja) a base de cerdo y pollo, que es más ligero que el de otras regiones pero con un sabor intenso y complejo. Suele servirse con finos fideos rizados y toppings como chashu (cerdo), menma (brote de bambú) y cebolla verde. La Villa del Ramen reúne a 8 de los mejores restaurantes locales en un solo lugar."
 ---
+published: false
 
 # Asahikawa: Jardines, Santuario y Ramen
 

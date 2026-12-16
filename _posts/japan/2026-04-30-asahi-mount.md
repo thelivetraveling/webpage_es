@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Ascensión al Monte Asahidake"
 excerpt: "Excursión desde Asahikawa al Monte Asahidake, el pico más alto de Hokkaido, visitando su centro de visitantes y el mirador Daiichi para vistas volcánicas."
@@ -95,6 +96,7 @@ faqs:
   - question: "¿Es necesario equipo especial para visitar el Monte Asahidake en abril?"
     answer: "Sí, en abril el Monte Asahidake suele estar aún cubierto de nieve. Es esencial llevar calzado de montaña con buen agarre, ropa de abrigo en capas, guantes y gorro. El sendero al mirador Daiichi puede estar resbaladizo. El teleférico opera normalmente, pero las condiciones de senderismo pueden variar según el clima."
 ---
+published: false
 
 # Monte Asahidake: Pico Más Alto de Hokkaido
 

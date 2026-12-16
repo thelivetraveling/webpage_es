@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "De Hokkaido a Tokio: regreso a la metrópolis"
 excerpt: "Viaje final desde Sapporo hasta Tokio: tren al aeropuerto de New Chitose, vuelo a Tokio y llegada al hotel en Asakusabashi."
@@ -97,6 +98,7 @@ faqs:
   - question: "¿Qué aeropuerto de Tokio es mejor para llegar al área de Asakusabashi?"
     answer: "El Aeropuerto de Haneda está más cerca del centro de Tokio y tiene mejores conexiones directas a Asakusabashi (se puede tomar el Keikyu Line hasta Asakusa y caminar o transferir). Desde Narita, se puede tomar el Narita Express (N'EX) hasta Tokyo Station y luego transferir a la línea JR Sobu para llegar a Asakusabashi. Ambas opciones son viables, pero Haneda es generalmente más conveniente."
 ---
+published: false
 
 # De Hokkaido a Tokio: regreso a la metrópolis
 

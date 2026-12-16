@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Kamakura: la antigua capital samurái"
 excerpt: "Excursión de un día desde Tokio a Kamakura, visitando templos históricos como el Kencho-ji y Hase-dera, el Gran Buda, el bosque de bambú de Hokokuji y el santuario Tsurugaoka Hachiman-gū."
@@ -199,6 +200,7 @@ faqs:
   - question: "¿Es necesario usar autobús en Kamakura o se puede caminar entre las atracciones?"
     answer: "Se puede caminar entre muchas atracciones centrales como Kamakura Station, Tsurugaoka Hachimangu, Komachi Street y Kencho-ji (15-20 minutos entre ellas). Sin embargo, para lugares más alejados como Hokokuji (bosque de bambú) o Hase-dera y el Gran Buda (en el área de Hase), es recomendable usar el autobús local o el Enoden (tren eléctrico) para ahorrar tiempo y energía."
 ---
+published: false
 
 # Kamakura: la antigua capital samurái
 

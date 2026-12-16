@@ -1,7 +1,8 @@
 ---
+published: false
 layout: single
 title: "Aomori y Hirosaki: Festival y Castillo"
-published: true
+published: false
 excerpt: "Excursión desde Morioka hasta Aomori y Hirosaki: museo Nebuta, parque costero, castillo histórico y distrito samurái preservado."
 date: 2026-04-19 07:00:00 +0200
 categories: ["japan"]
@@ -199,6 +200,7 @@ faqs:
   - question: "¿Es factible visitar Aomori y Hirosaki en un día desde Morioka?"
     answer: "Sí, pero es un itinerario intensivo. El shinkansen hasta Shin-Aomori tarda 45 minutos, luego 30 minutos en tren local a Hirosaki. Requiere planificación cuidadosa de horarios y limitar visitas a lo esencial."
 ---
+published: false
 
 # Aomori y Hirosaki: Cultura del Norte de Tōhoku
 

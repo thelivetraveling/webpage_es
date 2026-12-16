@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "De Onomichi a Nagoya"
 excerpt: "Viaje en Shinkansen desde Onomichi hasta Nagoya con parada en Fukuyama Station y visita al Sky Promenade, mirador al aire libre más alto de Japón."
@@ -79,6 +80,7 @@ faqs:
   - question: "¿Es necesario reservar entrada al Sky Promenade con antelación?"
     answer: "No es obligatorio, pero puede haber colas durante fines de semana y festivos. La entrada cuesta mil yenes para adultos y el observatorio abre de once de la mañana a diez de la noche."
 ---
+published: false
 
 # De Onomichi a Nagoya: Shinkansen y el Mirador Más Alto al Aire Libre de Japón
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Isla de Enoshima: santuario, cuevas y puestas de sol"
 excerpt: "Excursión desde Tokio a la isla de Enoshima, explorando su santuario, calles comerciales, cuevas marinas y disfrutando de las vistas desde THE SUNSET TERRACE."
@@ -222,6 +223,7 @@ faqs:
   - question: "¿Cuál es la mejor hora para visitar Enoshima para ver el atardecer?"
     answer: "Lo ideal es llegar a la isla a media tarde (alrededor de las 15:00-16:00), explorar el santuario, las calles comerciales y las cuevas, y luego dirigirse a THE SUNSET TERRACE o algún otro mirador occidental alrededor de 1 hora antes de la puesta de sol (consulta la hora exacta según la temporada). Los atardeceres sobre el Monte Fuji (en días despejados) y la bahía de Sagami son espectaculares."
 ---
+published: false
 
 # Isla de Enoshima: santuario, cuevas y puestas de sol
 

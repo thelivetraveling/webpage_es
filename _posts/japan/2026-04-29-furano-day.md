@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Explorando el corazón de Furano"
 excerpt: "Viaje desde Asahikawa a Furano para descubrir su santuario único, el marcador central de Hokkaido y el encantador Ningle Terrace en el bosque."
@@ -135,6 +136,7 @@ faqs:
   - question: "¿Qué es el Ningle Terrace y por qué es especial?"
     answer: "Ningle Terrace es un conjunto de pequeñas cabañas de madera en el bosque, cerca del New Furano Prince Hotel, donde artesanos locales crean y venden sus productos (velas, cristalería, cerámica, etc.). Es especialmente mágico al anochecer, cuando se iluminan las cabañas y senderos, creando una atmósfera de cuento de hadas. El acceso es gratuito."
 ---
+published: false
 
 # Furano: Centro Geográfico de Hokkaido
 

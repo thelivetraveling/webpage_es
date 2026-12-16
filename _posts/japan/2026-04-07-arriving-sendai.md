@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Ciudad base: Sendai"
 excerpt: "Cambio de ciudad base: autobús de montaña, shinkansen desde Karuizawa y llegada a la capital de Tōhoku, Sendai."
@@ -97,6 +98,7 @@ faqs:
   - question: "¿Es necesario reservar el autobús de Kusatsu a Karuizawa?"
     answer: "No es obligatorio en días laborables, pero en fines de semana y temporada alta conviene reservar con antelación para asegurar plaza en las rutas más populares."
 ---
+published: false
 
 # De las Termas de Kusatsu a Sendai
 

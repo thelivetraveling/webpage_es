@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Cambio de base: Morioka"
 excerpt: "Traslado desde Sendai hasta Morioka en shinkansen: nueva base para explorar el norte de Tōhoku y la costa de Iwate."
@@ -71,6 +72,7 @@ faqs:
   - question: "¿Qué diferencia hay entre Sendai y Morioka como base de viaje?"
     answer: "Morioka es más pequeña y tranquila que Sendai, con mejor acceso a la costa de Iwate, los valles interiores de Tōhoku y conexiones hacia Aomori y Hokkaido."
 ---
+published: false
 
 # Traslado a Morioka: Nueva Base en el Norte
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "De Shari a Kushiro: hacia el sur de Hokkaido"
 excerpt: "Viaje en tren desde Shari hasta Kushiro, explorando su mercado Washou, el monumento 'Cool KUSHIRO' y el puerto pesquero MOO en la costa sur."
@@ -97,6 +98,7 @@ faqs:
   - question: "¿Qué productos típicos se pueden encontrar en el mercado Washou de Kushiro?"
     answer: "El mercado Washou es famoso por su marisco fresco, especialmente el cangrejo de Kushiro (Kushiro-gani), el salmón, el erizo de mar y las vieiras. También se encuentran productos locales como algas, carne de venado (eshikan) y verduras de la región. Es un lugar excelente para probar el kaisendon (bol de arroz con marisco fresco) a un precio razonable."
 ---
+published: false
 
 # De Shari a Kushiro: hacia el sur de Hokkaido
 

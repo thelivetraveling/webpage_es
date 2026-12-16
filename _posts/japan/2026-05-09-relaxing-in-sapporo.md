@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Últimas estaciones: recorriendo los extremos de Sapporo"
 excerpt: "Último día en Sapporo explorando estaciones en los extremos norte y sur de la red de metro: Kitajunijo, Asabu y Fukuzumi."
@@ -92,6 +93,7 @@ faqs:
   - question: "¿Es fácil llegar al aeropuerto de New Chitose desde estas estaciones?"
     answer: "Sí, desde cualquier estación de metro en Sapporo, se puede llegar primero a la estación de Sapporo (ya sea directamente o con un trasbordo) y allí tomar el Rapid Airport train (JR) que llega al Aeropuerto New Chitose en aproximadamente 40 minutos. También hay servicios de autobús directo desde la terminal de autobuses de Sapporo, accesible desde varias estaciones de metro."
 ---
+published: false
 
 # Últimas estaciones: recorriendo los extremos de Sapporo
 

@@ -1,4 +1,5 @@
 ---
+published: false
 layout: single
 title: "Ishiwarizakura: el Cerezo de la Roca"
 excerpt: "Visita al cerezo histórico de Morioka que crece atravesando una roca granítica, símbolo natural de la ciudad de Iwate."
@@ -53,6 +54,7 @@ faqs:
   - question: "¿Hay entrada para ver el Ishiwarizakura?"
     answer: "No, el acceso es completamente gratuito. El árbol está ubicado en el patio de los tribunales de Morioka, abierto al público durante el día sin restricciones."
 ---
+published: false
 
 # El Cerezo que Parte la Roca
 
