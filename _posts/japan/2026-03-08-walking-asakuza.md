@@ -143,11 +143,11 @@ Cuando planeo un viaje a Tokio, Asakusa siempre está entre mis primeras priorid
 
 Empecé el día tan pronto como pude, y la decisión fue la mejor posible. Mientras Tokio despertaba, la **pagoda de cinco pisos de Sensō-ji** se recortaba contra un cielo completamente limpio, con apenas unas pocas personas paseando entre sus edificios. Es el momento del día que recomiendo a cualquier visitante: el conjunto, normalmente abarrotado, pertenece entonces a los locales y a los pájaros.
 
-{% include figure popup="yes" image_path="/assets/images/2026/03/08/pagoda-amanecer.webp" alt="La pagoda de cinco pisos de Sensō-ji al amanecer" caption="La pagoda de Sensō-ji al amanecer, antes de que llegaran las multitudes. Fotografía: The Live Traveling. Licencia: CC BY-SA 4.0." %}
+{% include figure class="vertical" popup="yes" image_path="/assets/images/2026/03/08/pagoda-amanecer.webp" alt="La pagoda de cinco pisos de Sensō-ji al amanecer" caption="La pagoda de Sensō-ji al amanecer, antes de que llegaran las multitudes. Fotografía: The Live Traveling. Licencia: CC BY-SA 4.0." %}
 
 Antes de entrar, hice lo que todo el mundo hace aquí: saqué un **omikuji**, una de esas fortunas de papel que venden las máquinas dentro de los recintos del templo por 100 yenes. Las hay buenas, malas y regulares, y la costumbre dice que si te toca una mala te la quedes atada al templo. A mí me salió la **noventa, "gran suerte" (daikichi)** — el primer día del viaje con un presagio tan positivo no se puede pedir más.
 
-{% include figure popup="yes" image_path="/assets/images/2026/03/08/omikuji-sensoji.webp" alt="Omikuji número 90 con la máxima suerte en Sensō-ji" caption="El omikuji número 90: la máxima suerte (daikichi) para empezar el viaje. Fotografía: The Live Traveling. Licencia: CC BY-SA 4.0." %}
+{% include figure class="vertical" popup="yes" image_path="/assets/images/2026/03/08/omikuji-sensoji.webp" alt="Omikuji número 90 con la máxima suerte en Sensō-ji" caption="El omikuji número 90: la máxima suerte (daikichi) para empezar el viaje. Fotografía: The Live Traveling. Licencia: CC BY-SA 4.0." %}
 
 Visitar **Sensō-ji** fue para mí uno de los momentos más potentes del día. [*ayer*]({{ "/japón/arriving-tokio/" | relative_url }}) ya estuve aquí por eso volví, y esta vez lo hice con calma, de madrugada. Este templo, el más antiguo de Tokio, tiene sus raíces en una leyenda que data del año 628, cuando dos hermanos pescadores (Hinokuma Hamanari y Takenari) sacaron una estatua dorada de Kannon del río Sumida. Esa estatua es la base de la devoción de este templo.
 
@@ -221,7 +221,7 @@ Cuando ya tenía hambre, la solución fue **Nara Seimen**, un pequeño restauran
 
 Antes de llegar, hicimos una parada frente a un restaurante español que vimos por el camino —no entramos, solo le hicimos una foto desde la calle—, porque a veces da grima ver un trocito de España a miles de kilómetros… pero es que además, por otro lado, es Tokio.
 
-{% include figure popup="yes" image_path="/assets/images/2026/03/08/restaurante-volco.webp" alt="Fachada del restaurante español Volcó" caption="Un trozo de España en Tokio: la fachada del restaurante Volcó. Fotografía: The Live Traveling. Licencia: CC BY-SA 4.0." %}
+{% include figure class="vertical" popup="yes" image_path="/assets/images/2026/03/08/restaurante-volco.webp" alt="Fachada del restaurante español Volcó" caption="Un trozo de España en Tokio: la fachada del restaurante Volcó. Fotografía: The Live Traveling. Licencia: CC BY-SA 4.0." %}
 
 ---
 

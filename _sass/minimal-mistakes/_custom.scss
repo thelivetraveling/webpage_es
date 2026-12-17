@@ -144,3 +144,16 @@ lite-youtube.lyt-activated > .lty-playbtn {
   white-space: nowrap;
   width: 1px;
 }
+/* Imagenes verticales: 20% mas pequenas (clase .vertical en el figure del post) */
+figure.vertical {
+  > a,
+  > img {
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  figcaption {
+    width: 100%;
+  }
+}
